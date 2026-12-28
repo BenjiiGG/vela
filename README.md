@@ -27,8 +27,14 @@ En **Addons** hay tres pestañas:
 - **Repositorios**: añade uno con su dirección, con un archivo `.zip` o con la página de
   un proyecto de GitHub.
 
-Por ejemplo, para instalar Torrest, pega en **Repositorios**
-`https://github.com/i96751414/plugin.video.torrest`.
+Si no sabes por dónde empezar, estos funcionan bien en VELA. Es solo una recomendación:
+
+- **RTVE**: programas a la carta y La 1 en directo. Está en **Explorar**.
+- **ESA Videos**: vídeos de la Agencia Espacial Europea. Está en **Explorar**.
+- **Torrest**: reproduce torrents. Pega en **Repositorios**
+  `https://github.com/i96751414/plugin.video.torrest`.
+- **Alfa**: busca películas y series en muchas webs. Pega en **Repositorios**
+  `https://github.com/alfa-addon/alfa-repo` y después instálalo desde **Explorar**.
 
 VELA no incluye addons ni contenidos, y no revisa los que instales: cada uno es un programa
 de terceros que se ejecuta con tus permisos. Úsalos solo con contenido al que tengas derecho.
