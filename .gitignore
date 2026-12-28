@@ -1,0 +1,12 @@
+node_modules/
+dist/
+runtime/
+.claude/
+src-tauri/target/
+src-tauri/gen/schemas/
+*.tsbuildinfo
+*.log
+*.db
+*.db-*
+.env*
+.DS_Store

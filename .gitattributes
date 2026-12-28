@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Es un vídeo, no TypeScript.
+src-tauri/tests/fixtures/clip.ts binary

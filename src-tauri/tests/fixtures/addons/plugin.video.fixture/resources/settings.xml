@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+    <category label="Cuenta">
+        <setting id="user" type="text" label="Usuario" default=""/>
+        <setting id="quality" type="enum" label="Calidad" lvalues="Alta|Baja" default="0"/>
+        <setting id="adult" type="bool" label="Adultos" default="false"/>
+    </category>
+</settings>
